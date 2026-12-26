@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kailasa Temple, Ellora</title>
+<meta name="description" content="Walk through a detailed 3D model of the Kailasa temple at Ellora, cut from a single hillside.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: Archivo; src: url(../../fonts/archivo-2.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap }
+:root { --ink: #f6ead8; --dark: #1d1611; --gold: #f0b65a }
+* { box-sizing: border-box; margin: 0 }
+html, body { height: 100%; overflow: hidden; background: #a9b4b8; font: 500 15px/1.45 Archivo, system-ui, sans-serif; color: var(--ink) }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: 0 }
+canvas:active { cursor: grabbing }
+#load { position: fixed; inset: 0; display: grid; place-content: center; gap: 14px; justify-items: center; text-align: center; background: var(--dark); transition: opacity .7s; padding: 24px; z-index: 5 }
+#load.gone { opacity: 0; pointer-events: none }
+h1 { font-size: clamp(30px, 6vw, 60px); font-weight: 700; line-height: 1.02; letter-spacing: -.02em; font-stretch: 88% }
+#load p { max-width: 40ch }
+#bar { width: 220px; height: 4px; background: #4a3b2e } #bar i { display: block; height: 100%; width: 0; background: var(--gold) }
+#ui { position: fixed; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 14px max(16px, env(safe-area-inset-left)) max(14px, env(safe-area-inset-bottom)); align-items: center; pointer-events: none; background: linear-gradient(transparent, #1d1611c4) }
+#ui > div { display: flex; gap: 4px; pointer-events: auto; overflow-x: auto; scrollbar-width: none; max-width: 100% }
+button { font: inherit; font-weight: 600; color: var(--ink); background: #1d1611b8; border: 0; border-radius: 6px; padding: 10px 14px; min-height: 44px; cursor: pointer; white-space: nowrap }
+button:hover { background: #3a2c20 } button[aria-pressed=true] { background: var(--gold); color: var(--dark) }
+button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px }
+#hint { flex: 1 1 220px; text-align: right; text-shadow: 0 1px 4px #000a }
+#go { position: fixed; right: 18px; bottom: 136px; width: 76px; height: 76px; border-radius: 50%; padding: 0; touch-action: none; user-select: none; -webkit-user-select: none }
+[hidden] { display: none !important }
+@media (max-width: 700px) { #hint { text-align: left; order: -1; flex-basis: 100% } }
+</style>
+<script type="importmap">{"imports":{"three":"../../vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas tabindex="0" aria-label="3D view of the Kailasa temple. Use the buttons to move between viewpoints."></canvas>
+<div id="load"><h1>Kailasa Temple</h1><p id="msg" role="status">Ellora, eighth century. A temple cut downwards out of one hillside.</p><div id="bar"><i></i></div></div>
+<div id="ui" hidden>
+  <div id="views" role="group" aria-label="Viewpoints"></div>
+  <div id="times" role="group" aria-label="Time of day"></div>
+  <p id="hint"></p>
+</div>
+<button id="go" type="button" hidden>Walk</button>
+<script type="module" src="main.js"></script>
+</body>
+</html>

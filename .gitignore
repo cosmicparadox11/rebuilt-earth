@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+.env*
+upload/
+.wrangler/
+.claude/
+.private-words
+NOTES.md
+# Another project's list, no licence stated: fetch it yourself, see the README
+tools/slop-cities.json

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rebuilt Earth: visit places people remade in 3D</title>
+<meta name="description" content="A 3D globe of real places that people have rebuilt in the browser. Pick one and walk in.">
+<meta name="theme-color" content="#1b3bb8">
+<meta property="og:title" content="Rebuilt Earth">
+<meta property="og:description" content="A 3D globe of real places that people have rebuilt in the browser. Pick one and walk in.">
+<meta property="og:image" content="share.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<a class="skip" href="#list">Skip to the list of places</a>
+<main id="app">
+  <div id="stage"><canvas id="globe" aria-label="Globe with a small model at every rebuilt place. The same places are in the list."></canvas><div id="labels" aria-hidden="true"></div></div>
+  <header>
+    <h1>Rebuilt Earth</h1>
+    <p>Real places, remade in 3D by people around the world. Pick one and go inside.</p>
+  </header>
+  <section id="panel" aria-label="Places">
+    <div id="browse">
+      <div class="tools">
+        <label class="search"><span class="sr">Search places, countries or makers</span><input id="q" type="search" placeholder="Search places" autocomplete="off"></label>
+        <button id="surprise" type="button">Take me anywhere</button>
+      </div>
+      <div id="types" role="group" aria-label="Show only 3D models or only 3D scans"></div>
+      <div id="kinds" role="group" aria-label="Filter by kind"></div>
+      <p id="count" role="status"></p>
+      <ul id="list" tabindex="-1"></ul>
+      <footer>Every place belongs to its maker. City links come partly from <a href="https://github.com/zz85/slop-cities" target="_blank" rel="noopener">Awesome Slop Cities</a>. Land and clouds: NASA Blue Marble and VIIRS (clouds of 22 September 2024), via NASA GIBS. Heights and sea floor: NOAA ETOPO 2022. Coasts: Natural Earth. <span id="checked"></span></footer>
+    </div>
+    <article id="detail" hidden tabindex="-1" aria-live="polite"></article>
+  </section>
+</main>
+<div id="visit" hidden role="dialog" aria-modal="true" aria-labelledby="v-title">
+  <div class="bar">
+    <button id="leave" type="button">Back to the globe</button>
+    <p><strong id="v-title"></strong> <span>by <a id="v-by" target="_blank" rel="noopener"></a></span></p>
+    <a id="v-open" target="_blank" rel="noopener">Open in its own tab</a>
+  </div>
+  <div id="frame"><p id="v-wait"></p></div>
+</div>
+<noscript><p class="nojs">This map needs JavaScript to draw the globe.</p></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>

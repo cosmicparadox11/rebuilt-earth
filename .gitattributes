@@ -1,0 +1,5 @@
+* -text
+vendor/** linguist-vendored
+data/** linguist-generated
+places/** linguist-generated
+tools/land.js linguist-generated
