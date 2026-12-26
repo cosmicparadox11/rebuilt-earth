@@ -1,26 +1,45 @@
 # Rebuilt Earth
 
-**A 3D globe of real places that people have rebuilt in 3D. Pick one and walk in.**
+**Walk through 250 real places in 3D, all on one globe.** Ancient temples, lost cities and modern streets, rebuilt by 150 makers around the world.
 
-### [Open Rebuilt Earth →](https://rebuilt-earth.pages.dev)
-
-Free, no account, nothing to install. Works in any modern browser, best on a computer.
+[![Open the site](https://img.shields.io/badge/Open_the_site-rebuilt--earth.pages.dev-1b3bb8)](https://rebuilt-earth.pages.dev)
+[![Places](https://img.shields.io/badge/places-250-ffcf33)](PLACES.md)
+[![Makers](https://img.shields.io/badge/makers-150-e0489b)](PLACES.md)
+[![Updated every 3 days](https://img.shields.io/badge/updated-every_3_days-2ea44f)](#updates)
+[![Stars](https://img.shields.io/github/stars/cosmicparadox11/rebuilt-earth)](https://github.com/cosmicparadox11/rebuilt-earth/stargazers)
 
 [![The globe, with a mark at every rebuilt place](docs/globe.jpg)](https://rebuilt-earth.pages.dev)
 
-**250 places in 68 countries and territories:** 90 models and 160 scans.
+### [Open Rebuilt Earth →](https://rebuilt-earth.pages.dev)
 
-- **3D models** (yellow cubes) are built by hand, in code or with AI: the Taj Mahal, New York, Geneva, Kowloon Walled City in 1989.
-- **3D scans** (pink frames) are captured from the real place with photos or lasers: Angkor Wat, the Colosseum, Abu Simbel.
+Free, no account, nothing to install. Works in any modern browser, best on a computer. Big cities can take a minute or more to load.
 
-Search by place, country or maker, filter by kind, or press **Take me anywhere**.
+## Go inside
 
-## Two places made for this globe
+Choose a picture to visit the place.
 
-| [Hampi, today and in 1540](https://rebuilt-earth.pages.dev/#hampi/inside) | [Kailasa Temple, Ellora](https://rebuilt-earth.pages.dev/#kailasa/inside) |
+| [![Kwong Ming Street in Kowloon Walled City, in the rain](docs/kowloon.jpg)](https://rebuilt-earth.pages.dev/#kowloon-1989) | [![A yellow taxi on 5th Avenue, New York](docs/new-york.jpg)](https://rebuilt-earth.pages.dev/#new-york) |
 |---|---|
-| ![The Vitthala temple court at Hampi in 1540](docs/hampi.jpg) | ![Kailasa Temple cut down into the hillside](docs/kailasa.jpg) |
-| Walk the ruins, then slide back through the years and watch the city rise from 1336. | The temple cut downwards out of one hillside. Fly over the pit, then walk the court. |
+| **Kowloon Walled City, 1989**<br>Made by [danyiimp](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989) | **New York**<br>Made by [mrdoob](https://github.com/mrdoob/slop-newyork) |
+| [![Riding a bike across Terreiro do Paço, Lisbon](docs/lisbon.jpg)](https://rebuilt-earth.pages.dev/#bike-lisbon) | [![A gate on the way up to Himeji Castle](docs/himeji.jpg)](https://rebuilt-earth.pages.dev/#himeji) |
+| **Lisbon by bike**<br>Made by [drcollect](https://github.com/drcollect/bike-lisbon) | **Himeji Castle**<br>Made by [satsuki-c6s](https://github.com/satsuki-c6s/ai-3d-japan-scenery) |
+| [![The Vitthala temple court at Hampi in 1540](docs/hampi.jpg)](https://rebuilt-earth.pages.dev/#hampi) | [![Kailasa Temple cut down into the hillside](docs/kailasa.jpg)](https://rebuilt-earth.pages.dev/#kailasa) |
+| **Hampi, today and in 1540**<br>Made by CosmicParadox for this globe | **Kailasa Temple, Ellora**<br>Made by CosmicParadox for this globe |
+
+**[See all 250 places and their makers →](PLACES.md)**
+
+## What you can do
+
+- **Tell models from scans.** 90 yellow cubes are 3D models, built by hand, in code or with AI. 160 pink frames are 3D scans, captured from the real place with photos or lasers.
+- **Search** by place, country or maker, or filter by cities, monuments and ancient sites.
+- **Take me anywhere** picks a place for you.
+- **Travel in time at Hampi:** slide from 1336 to today and watch the city rise and fall. A colour view shows what survives, what is restored from evidence and what is interpretation.
+
+## Updates
+
+**Updated every 3 days** with new places. Last update: 26 December 2026.
+
+Star or watch this repository to follow along.
 
 ## Made with AI
 
@@ -53,10 +72,11 @@ Then open http://localhost:5178.
 | `data/places.js` | Every place, with its maker and link |
 | `tools/curated.mjs` | The hand-picked list. Add a line here to add a place |
 | `tools/build-data.mjs` | Checks every link and writes `data/places.js`. First save `map/data/cities.json` from [Awesome Slop Cities](https://github.com/zz85/slop-cities) as `tools/slop-cities.json` |
+| `tools/build-list.mjs` | Writes [PLACES.md](PLACES.md), the list of places and makers |
 | `places/` | Hampi and Kailasa |
 
 ## Credits and rights
 
-Each linked place belongs to its maker and runs from the maker's own site, or from Sketchfab's or SuperSplat's viewer. None of their work is copied here. Sources and licences for everything in this repository are in [CREDITS.md](CREDITS.md).
+**Thank you to the 150 makers.** Each linked place belongs to its maker and runs from the maker's own site, or from Sketchfab's or SuperSplat's viewer. None of their models or code is copied here. The four pictures of their places above were taken from the running sites, whose makers share them under the MIT licence. Every maker is named and linked in [PLACES.md](PLACES.md). Sources and licences for everything in this repository are in [CREDITS.md](CREDITS.md).
 
 If you like it, a star helps other people find it.
