@@ -11,7 +11,7 @@ No open licence has been chosen for the site's own code or for the Hampi and Kai
 | Coasts | Natural Earth 1:50m | public domain |
 | Some city links and makers | [Awesome Slop Cities](https://github.com/zz85/slop-cities) | none stated; only names, links, makers and coordinates are used |
 
-## Pictures in the README (`docs/`)
+## Pictures and video in the README (`docs/`)
 
 | Picture | Place made by | Licence |
 |---|---|---|
@@ -20,6 +20,8 @@ No open licence has been chosen for the site's own code or for the Hampi and Kai
 | `lisbon.jpg` | [drcollect](https://github.com/drcollect/bike-lisbon). Map data: © OpenStreetMap contributors (ODbL), Overture Maps Foundation. Ground heights: MDT-2m © Direção-Geral do Território and GEDTM30, changed (CC BY 4.0). [Full credits](https://drcollect.github.io/bike-lisbon/credits.html) | MIT |
 | `himeji.jpg`, `itsukushima.jpg` | [satsuki-c6s](https://github.com/satsuki-c6s/ai-3d-japan-scenery) | MIT |
 | `globe.jpg`, `hampi.jpg` | CosmicParadox | see above and below |
+
+The short video (`rebuilt-earth.mp4`, `preview.webp`) shows the same six places, with the same makers, sources and licences. Each maker is named on screen. Its music is by CosmicParadox.
 
 ## Hampi (`places/hampi`)
 

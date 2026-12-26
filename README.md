@@ -10,9 +10,17 @@
 
 [![The globe, with a mark at every rebuilt place](docs/globe.jpg)](https://rebuilt-earth.pages.dev)
 
-### [Open Rebuilt Earth →](https://rebuilt-earth.pages.dev)
+## Visit: [rebuilt-earth.pages.dev](https://rebuilt-earth.pages.dev)
 
 Free, no account, nothing to install. Works in any modern browser, best on a computer. Big cities can take a minute or more to load.
+
+## Watch the short video
+
+[![Moving preview of the short video](docs/preview.webp)](docs/rebuilt-earth.mp4)
+
+**[▶ Watch it with sound (39 seconds)](docs/rebuilt-earth.mp4)**, then **[visit the places yourself](https://rebuilt-earth.pages.dev)**.
+
+Places shown, with thanks to their makers: Kowloon Walled City by [danyiimp](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989), New York by [mrdoob](https://github.com/mrdoob/slop-newyork), Hampi by CosmicParadox, Itsukushima Shrine and Himeji Castle by [satsuki-c6s](https://github.com/satsuki-c6s/ai-3d-japan-scenery), and Lisbon by [drcollect](https://github.com/drcollect/bike-lisbon).
 
 ## Go inside
 
@@ -77,6 +85,6 @@ Then open http://localhost:5178.
 
 ## Credits and rights
 
-**Thank you to the 150 makers.** Each linked place belongs to its maker and runs from the maker's own site, or from Sketchfab's or SuperSplat's viewer. None of their models or code is copied here. The five pictures of their places above were taken from the running sites, whose makers share them under the MIT licence. Every maker is named and linked in [PLACES.md](PLACES.md). Sources and licences for everything in this repository are in [CREDITS.md](CREDITS.md).
+**Thank you to the 150 makers.** Each linked place belongs to its maker and runs from the maker's own site, or from Sketchfab's or SuperSplat's viewer. None of their models or code is copied here. The pictures and video clips of their places above were taken from the running sites, whose makers share them under the MIT licence. Every maker is named and linked in [PLACES.md](PLACES.md). Sources and licences for everything in this repository are in [CREDITS.md](CREDITS.md).
 
 If you like it, a star helps other people find it.
