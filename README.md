@@ -16,9 +16,9 @@ Free, no account, nothing to install. Works in any modern browser, best on a com
 
 ## Watch the short video
 
-[![Moving preview of the short video](docs/preview.webp)](docs/rebuilt-earth.mp4)
+[![Moving preview of the short video](docs/preview.webp)](https://cdn.jsdelivr.net/gh/cosmicparadox11/rebuilt-earth@main/docs/rebuilt-earth.mp4)
 
-**[▶ Watch it with sound (39 seconds)](docs/rebuilt-earth.mp4)**, then **[visit the places yourself](https://rebuilt-earth.pages.dev)**.
+**[▶ Watch it with sound (39 seconds)](https://cdn.jsdelivr.net/gh/cosmicparadox11/rebuilt-earth@main/docs/rebuilt-earth.mp4)**, then **[visit the places yourself](https://rebuilt-earth.pages.dev)**.
 
 Places shown, with thanks to their makers: Kowloon Walled City by [danyiimp](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989), New York by [mrdoob](https://github.com/mrdoob/slop-newyork), Hampi by CosmicParadox, Itsukushima Shrine and Himeji Castle by [satsuki-c6s](https://github.com/satsuki-c6s/ai-3d-japan-scenery), and Lisbon by [drcollect](https://github.com/drcollect/bike-lisbon).
 
