@@ -21,10 +21,10 @@ Choose a picture to visit the place.
 | [![Kwong Ming Street in Kowloon Walled City, in the rain](docs/kowloon.jpg)](https://rebuilt-earth.pages.dev/#kowloon-1989) | [![A yellow taxi on 5th Avenue, New York](docs/new-york.jpg)](https://rebuilt-earth.pages.dev/#new-york) |
 |---|---|
 | **Kowloon Walled City, 1989**<br>Made by [danyiimp](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989) | **New York**<br>Made by [mrdoob](https://github.com/mrdoob/slop-newyork) |
+| [![The Vitthala temple court at Hampi in 1540](docs/hampi.jpg)](https://rebuilt-earth.pages.dev/#hampi) | [![The great gate of Itsukushima Shrine standing in the sea at sunset](docs/itsukushima.jpg)](https://rebuilt-earth.pages.dev/#itsukushima) |
+| **Hampi, today and in 1540**<br>Made by CosmicParadox for this globe | **Itsukushima Shrine, Japan**<br>Made by [satsuki-c6s](https://github.com/satsuki-c6s/ai-3d-japan-scenery) |
 | [![Riding a bike across Terreiro do Paço, Lisbon](docs/lisbon.jpg)](https://rebuilt-earth.pages.dev/#bike-lisbon) | [![A gate on the way up to Himeji Castle](docs/himeji.jpg)](https://rebuilt-earth.pages.dev/#himeji) |
-| **Lisbon by bike**<br>Made by [drcollect](https://github.com/drcollect/bike-lisbon) | **Himeji Castle**<br>Made by [satsuki-c6s](https://github.com/satsuki-c6s/ai-3d-japan-scenery) |
-| [![The Vitthala temple court at Hampi in 1540](docs/hampi.jpg)](https://rebuilt-earth.pages.dev/#hampi) | [![Kailasa Temple cut down into the hillside](docs/kailasa.jpg)](https://rebuilt-earth.pages.dev/#kailasa) |
-| **Hampi, today and in 1540**<br>Made by CosmicParadox for this globe | **Kailasa Temple, Ellora**<br>Made by CosmicParadox for this globe |
+| **Lisbon by bike**<br>Made by [drcollect](https://github.com/drcollect/bike-lisbon) | **Himeji Castle, Japan**<br>Made by [satsuki-c6s](https://github.com/satsuki-c6s/ai-3d-japan-scenery) |
 
 **[See all 250 places and their makers →](PLACES.md)**
 
@@ -43,7 +43,7 @@ Star or watch this repository to follow along.
 
 ## Made with AI
 
-- **Claude:** this site, Hampi and Kailasa were built with [Claude Code](https://claude.com/claude-code), directed by CosmicParadox.
+- **Claude:** this site and its Hampi were built with [Claude Code](https://claude.com/claude-code), directed by CosmicParadox.
 - **Other makers** used their own tools. For example, [Kowloon Walled City 1989](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989) was built with GPT-6.3 Astra, the [Taj Mahal](https://github.com/wtfdivyanshh/3dtajmahal) with ChatGPT, and [Lisbon by bike](https://github.com/drcollect/bike-lisbon) with Claude.
 
 This is an independent project, not connected to Anthropic or OpenAI.
@@ -73,10 +73,10 @@ Then open http://localhost:5178.
 | `tools/curated.mjs` | The hand-picked list. Add a line here to add a place |
 | `tools/build-data.mjs` | Checks every link and writes `data/places.js`. First save `map/data/cities.json` from [Awesome Slop Cities](https://github.com/zz85/slop-cities) as `tools/slop-cities.json` |
 | `tools/build-list.mjs` | Writes [PLACES.md](PLACES.md), the list of places and makers |
-| `places/` | Hampi and Kailasa |
+| `places/` | Places hosted on the site itself, such as Hampi |
 
 ## Credits and rights
 
-**Thank you to the 150 makers.** Each linked place belongs to its maker and runs from the maker's own site, or from Sketchfab's or SuperSplat's viewer. None of their models or code is copied here. The four pictures of their places above were taken from the running sites, whose makers share them under the MIT licence. Every maker is named and linked in [PLACES.md](PLACES.md). Sources and licences for everything in this repository are in [CREDITS.md](CREDITS.md).
+**Thank you to the 150 makers.** Each linked place belongs to its maker and runs from the maker's own site, or from Sketchfab's or SuperSplat's viewer. None of their models or code is copied here. The five pictures of their places above were taken from the running sites, whose makers share them under the MIT licence. Every maker is named and linked in [PLACES.md](PLACES.md). Sources and licences for everything in this repository are in [CREDITS.md](CREDITS.md).
 
 If you like it, a star helps other people find it.

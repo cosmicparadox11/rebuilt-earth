@@ -18,8 +18,8 @@ No open licence has been chosen for the site's own code or for the Hampi and Kai
 | `kowloon.jpg` | [danyiimp](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989) | MIT, © 2026 Daniil Malai |
 | `new-york.jpg` | [mrdoob](https://github.com/mrdoob/slop-newyork). City data: NYC Open Data, MTA | MIT |
 | `lisbon.jpg` | [drcollect](https://github.com/drcollect/bike-lisbon). Map data: © OpenStreetMap contributors (ODbL), Overture Maps Foundation. Ground heights: MDT-2m © Direção-Geral do Território and GEDTM30, changed (CC BY 4.0). [Full credits](https://drcollect.github.io/bike-lisbon/credits.html) | MIT |
-| `himeji.jpg` | [satsuki-c6s](https://github.com/satsuki-c6s/ai-3d-japan-scenery) | MIT |
-| `globe.jpg`, `hampi.jpg`, `kailasa.jpg` | CosmicParadox | see above and below |
+| `himeji.jpg`, `itsukushima.jpg` | [satsuki-c6s](https://github.com/satsuki-c6s/ai-3d-japan-scenery) | MIT |
+| `globe.jpg`, `hampi.jpg` | CosmicParadox | see above and below |
 
 ## Hampi (`places/hampi`)
 
